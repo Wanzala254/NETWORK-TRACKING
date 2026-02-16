@@ -1,0 +1,164 @@
+/* Dashboard Page Styles */
+
+.title {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+}
+
+.centered {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+}
+
+.error {
+  color: var(--danger);
+  padding: 1rem;
+}
+
+.healthCard {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.healthHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.healthLabel {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.healthScore {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.healthStatus {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.healthFactors {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.factor {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--text-secondary);
+}
+
+.factorLabel {
+  font-weight: 500;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.cardLabel {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.cardValue {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.unit {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.section {
+  margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+  font-size: 1.125rem;
+  margin-bottom: 0.75rem;
+}
+
+.trafficChart {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 120px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+
+.trafficBar {
+  flex: 1;
+  min-width: 4px;
+  background: var(--accent);
+  border-radius: 2px;
+  height: var(--bar-height);
+}
+
+/* Traffic bar height classes for different data ranges */
+.barSmall { --bar-height: 10%; }
+.barLow { --bar-height: 20%; }
+.barMedium { --bar-height: 40%; }
+.barHigh { --bar-height: 60%; }
+.barMax { --bar-height: 80%; }
+
+.updated {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.colorSuccess {
+  color: var(--success);
+}
+
+.colorDanger {
+  color: var(--danger);
+}
+
+.colorAccent {
+  color: var(--accent);
+}
+
+.colorWarning {
+  color: var(--warning);
+}
+
+.colorTextSecondary {
+  color: var(--text-secondary);
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
